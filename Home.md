@@ -9,4 +9,4 @@ saprptdump features
     include things
     a = b
 
-For more information, check this out.
+For more information, check [this](https://github.com/blood2flare/saprptdump/wiki/this-page) out.
